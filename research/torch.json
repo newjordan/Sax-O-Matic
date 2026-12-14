@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "request": {
+    "score": "title.abc",
+    "style": "Unaccompanied warm breathy tenor saxophone, intimate midnight smooth jazz, expressive legato, gentle blues inflections, lyrical vibrato, dry close microphone, purely instrumental, 70 BPM",
+    "seed": 772031,
+    "tokens": 1373
+  },
+  "score_sha256": "25a999fb0cebfe001a5d95fb132b30b7bd9738a36737798db1da56d34ea8989b",
+  "wav": "torch.wav",
+  "wav_sha256": "99823b650ff65b569455a4cbed10c9fba745eeb3d2c9afe551e83b97b068f8b4",
+  "semantic_sha256": "d04ad57292d4b814f7032ed58544913a8fc9fe7ada3d832e8f5d180557088bc8",
+  "seconds": 54.91866666666667,
+  "wall_s": 40.44,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "peak_allocated_bytes": 9038339584,
+  "clamped_samples": 0
+}

@@ -1,0 +1,7 @@
+9232b6ad386c7af9b100f538315a2eaf788f4abae33490f632f6e14cd187e4c9  ./model/sidecars/spec_vocab_map.json
+203830cebde6e3644eb291925362990d198e66c3b6006cd11f1aaa21904bcc61  ./model/sidecars/yue2-generation-config.json
+99cde0d18eda50737acc3608ded6db6e20193245da7afa04f0e41dcbc88435a6  ./model/sidecars/yue2-model-config.json
+bfb9c1e0a9d3ac749caa5d485d986c959377badc0fec08933a994c7709a444e0  ./model/sidecars/yue2-qwen.tiktoken
+f0191bb9694009956de44e0c361a6f1334760be4c8f848e599bde242a54a0970  ./model/sidecars/yue2-vae-config.json
+e9171af67cbc95a9f137511ca3dccbcb7e7aa5b4a4b30dda601c869c59324462  ./model/yue2-3b-q8_0.gguf
+d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d  ./model/yue2-vae-f16.gguf
