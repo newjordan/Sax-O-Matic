@@ -1,0 +1,17 @@
+MIDNIGHT TRAILS  /  NEWJORDAN
+
+01  The Last Local   1:16
+02  Mercury Avenue   1:07
+03  Room 617   0:47
+04  Midnight Trails   1:25
+05  Blue Hour on Lake Shore Drive   1:11
+06  Signal Lost   0:52
+07  Pacific After Dark   1:08
+08  First Ferry Home   1:32
+
+One last train east, a drive along the lake, and the first boat out in the morning.
+
+Original instrumental session · newjordan / Chantless Band
+Tenor: generated with the local YuE2 saxophone model, one continuous performance per horn track. Room 617 and Signal Lost are keyboard interludes. Arranged rhythm section and keys. Artwork generated for this record.
+Salamander Grand Piano by Alexander Holm, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), via https://tonejs.github.io/audio/salamander/ — resampled, filtered and arranged.
+Special thanks to TokenBender for Chantless and Modal for supporting the wider research with GPU infrastructure.
