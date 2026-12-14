@@ -14,6 +14,8 @@
 
 **[▶ Listen to the full album](https://newjordan.github.io/Sax-O-Matic/midnight-trails/)** · 8 tracks · 9:18 · [MP3](https://newjordan.github.io/Sax-O-Matic/midnight-trails/Midnight-Trails-mp3.zip) · [FLAC](https://newjordan.github.io/Sax-O-Matic/midnight-trails/Midnight-Trails-flac.zip)
 
+**[▶ Watch the Midnight Trails music video · 1:34](https://newjordan.github.io/Sax-O-Matic/midnight-trails/#video)**
+
 ## The compression challenge
 
 TokenBender posed a question: could a model shrink to 10% of its original size and still perform a chosen task as well as the original? Over three weeks, [newjordan](https://github.com/newjordan) explored that question with YuE2 in two settings: continuous lo-fi music generation and solo saxophone performance. Music made it possible to listen for changes and measure them against a score or an isolated recording.
