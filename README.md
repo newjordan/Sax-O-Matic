@@ -2,6 +2,8 @@
 
 ![A knight playing tenor saxophone at sunset](sax-o-matic.png)
 
+**[▶ Listen to Midnight Trails · 1:25](https://cdn.jsdelivr.net/gh/newjordan/Sax-O-Matic@main/midnight-trails.mp3)** · [Isolated tenor saxophone](https://cdn.jsdelivr.net/gh/newjordan/Sax-O-Matic@main/research/raw.wav)
+
 Sax-O-Matic is a version of [YuE2-3B](https://huggingface.co/m-a-p/YuE2-3B) specialized for solo tenor saxophone. It uses [TokenBender’s Chantless method](https://github.com/DeusExperiments/chantless) to suppress vocals.
 
 The model takes a melody in ABC notation and a text description of the playing style. The included Python runner saves the performance as a 48 kHz stereo WAV file. A random seed controls variation between takes, and the token count sets the duration at 25 tokens per second.
